@@ -36,5 +36,6 @@ A web-based system for room booking, customer management and billing.
 ![Rooms](screenshots/rooms.png)
 
 ## What I learned
+Building this project taught me how to connect a PHP application to a MySQL database and keep the data consistent across rooms, bookings, payments and staff. I built a separate admin area for managing rooms and bookings, confirming reservations, recording payments and printing invoices.
 
-(Write 2 or 3 sentences about how you designed the database or handled booking and billing.)
+It also taught me how the front end and back end work together: HTML forms send data to PHP, PHP reads from and writes to the database, and the results come back to the page. While preparing the project for GitHub, I learned to keep database settings out of the public code and to share a project that other people can set up themselves.
