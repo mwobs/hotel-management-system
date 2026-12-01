@@ -24,8 +24,8 @@ A web-based system for room booking, customer management and billing.
 
 1. Install [XAMPP](https://www.apachefriends.org/) and start **Apache** and **MySQL**.
 2. Copy this project folder into `C:\xampp\htdocs\`.
-3. Open phpMyAdmin (`http://localhost/phpmyadmin`), create a database, and import `hotel_database.sql`.
-4. Copy `config.example.php` to `config.php` and fill in your database details (on XAMPP: host `localhost`, user `root`, empty password, and the name of the database you created).
+3. Open phpMyAdmin (`http://localhost/phpmyadmin`), create a database named `myproject`, and import `hotel_database.sql`.
+4. Copy `config.example.php` to `config.php`. On XAMPP the default settings (host `localhost`, user `root`, empty password) work with the database name `myproject`.
 5. Open `http://localhost/hotel-management-system/` in your browser.
 
 ## Screenshots
