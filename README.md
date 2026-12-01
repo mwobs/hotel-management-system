@@ -30,7 +30,10 @@ A web-based system for room booking, customer management and billing.
 
 ## Screenshots
 
-(Add screenshots here)
+![Home page](screenshots/home.png)
+![Booking](screenshots/booking.png)
+![Admin dashboard](screenshots/facilities.png)
+![Rooms](screenshots/rooms.png)
 
 ## What I learned
 
